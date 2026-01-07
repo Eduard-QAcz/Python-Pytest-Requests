@@ -63,4 +63,4 @@ pytest tests/test_pokemon.py
 
 ## Автор
 
-Герман Дольников ([@dolnikov](https://t.me/dolnikov))
+Эдуард Кильмухаметов ([@kilka_e](https://t.me/kilka_e))
